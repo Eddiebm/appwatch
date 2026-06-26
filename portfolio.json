@@ -1,0 +1,1962 @@
+{
+  "generatedAt": "2026-06-26T20:43:15.293Z",
+  "owner": "Eddiebm",
+  "totals": {
+    "repos": 90,
+    "active": 69,
+    "archived": 21,
+    "deployed": 48,
+    "supabaseDrift": 4,
+    "onNeon": 17,
+    "hasStripe": 9,
+    "stale": 10
+  },
+  "orphanVercelProjects": [
+    "same-game-new-tools",
+    "frontend",
+    "dist-os-web",
+    "web",
+    "formation-wizard",
+    "email-archaeologist",
+    "frank",
+    "workspace",
+    "mama-link",
+    "axis-ai-chief-of-staff",
+    "vitalink-3163j",
+    "app",
+    "roofingcalcpro",
+    "funny-almeida-462b4c",
+    "govops",
+    "furnished-finder-response-1y9t",
+    "vitalink-fvuxj",
+    "career-platform",
+    "promptguide-fix",
+    "lunch2idea",
+    "rebuild-ideabylunch-com-3notq",
+    "hermes-dashboard",
+    "grace-african-outreach"
+  ],
+  "repos": [
+    {
+      "name": "build-my-first-agent",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 318,
+      "pushed": "2026-06-26",
+      "ageDays": 0,
+      "archived": false,
+      "vercel": "build-my-first-agent",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": true,
+        "jose": true,
+        "next": true
+      },
+      "flags": [
+        "$"
+      ],
+      "url": "https://github.com/Eddiebm/build-my-first-agent"
+    },
+    {
+      "name": "LeasingApp",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 3203,
+      "pushed": "2026-06-26",
+      "ageDays": 0,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": true,
+        "jose": true,
+        "next": true
+      },
+      "flags": [
+        "NO-DEPLOY",
+        "$"
+      ],
+      "url": "https://github.com/Eddiebm/LeasingApp"
+    },
+    {
+      "name": "ablavie",
+      "description": "ablavie",
+      "lang": "HTML",
+      "visibility": "PUBLIC",
+      "sizeKB": 61,
+      "pushed": "2026-06-26",
+      "ageDays": 0,
+      "archived": false,
+      "vercel": "ablavie",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/ablavie"
+    },
+    {
+      "name": "handholding-engine",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 282,
+      "pushed": "2026-06-26",
+      "ageDays": 0,
+      "archived": false,
+      "vercel": "handholding-engine",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/handholding-engine"
+    },
+    {
+      "name": "MarketPilot",
+      "description": "MarketPilot AI – The AI that does the work of a CMO's entire team",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 945,
+      "pushed": "2026-06-26",
+      "ageDays": 0,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/MarketPilot"
+    },
+    {
+      "name": "distribution-os",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 59,
+      "pushed": "2026-06-26",
+      "ageDays": 0,
+      "archived": false,
+      "vercel": "distribution-os",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/distribution-os"
+    },
+    {
+      "name": "ideabylunch",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 949,
+      "pushed": "2026-06-26",
+      "ageDays": 0,
+      "archived": false,
+      "vercel": "ideabylunch",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": true,
+        "jose": false,
+        "next": true
+      },
+      "flags": [
+        "$"
+      ],
+      "url": "https://github.com/Eddiebm/ideabylunch"
+    },
+    {
+      "name": "rental-dashboard",
+      "description": "Rental dashboard",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 37,
+      "pushed": "2026-06-25",
+      "ageDays": 1,
+      "archived": false,
+      "vercel": "rental-dashboard",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": true,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/rental-dashboard"
+    },
+    {
+      "name": "coare-missionos",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 180,
+      "pushed": "2026-06-24",
+      "ageDays": 1,
+      "archived": false,
+      "vercel": "coare-missionos",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/coare-missionos"
+    },
+    {
+      "name": "govcon-intel",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 158,
+      "pushed": "2026-06-24",
+      "ageDays": 2,
+      "archived": false,
+      "vercel": "govcon-intel",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/govcon-intel"
+    },
+    {
+      "name": "MedOS",
+      "description": "Nurse AI App",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 18290,
+      "pushed": "2026-06-21",
+      "ageDays": 5,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/MedOS"
+    },
+    {
+      "name": "founder-kit",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 293,
+      "pushed": "2026-06-20",
+      "ageDays": 6,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": true,
+        "next": true
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/founder-kit"
+    },
+    {
+      "name": "pharma-africa",
+      "description": "",
+      "lang": "Python",
+      "visibility": "PUBLIC",
+      "sizeKB": 293,
+      "pushed": "2026-06-19",
+      "ageDays": 7,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/pharma-africa"
+    },
+    {
+      "name": "relentis",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 368,
+      "pushed": "2026-06-15",
+      "ageDays": 11,
+      "archived": false,
+      "vercel": "relentis",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": true,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/relentis"
+    },
+    {
+      "name": "coare-holdings",
+      "description": "COARE Holdings",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 34966,
+      "pushed": "2026-06-15",
+      "ageDays": 11,
+      "archived": false,
+      "vercel": "coare-holdings",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/coare-holdings"
+    },
+    {
+      "name": "dor-web",
+      "description": "Missouri DOR case",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 36,
+      "pushed": "2026-06-15",
+      "ageDays": 11,
+      "archived": false,
+      "vercel": "dor-web",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": true,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/dor-web"
+    },
+    {
+      "name": "ai-estimator",
+      "description": "AI Estimator",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 40,
+      "pushed": "2026-06-15",
+      "ageDays": 11,
+      "archived": false,
+      "vercel": "ai-estimator",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": true,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/ai-estimator"
+    },
+    {
+      "name": "vettedcrew",
+      "description": "VettedCrew",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 66,
+      "pushed": "2026-06-15",
+      "ageDays": 11,
+      "archived": false,
+      "vercel": "vettedcrew",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/vettedcrew"
+    },
+    {
+      "name": "command-app",
+      "description": "Command app",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 188,
+      "pushed": "2026-06-15",
+      "ageDays": 11,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/command-app"
+    },
+    {
+      "name": "cleanslate",
+      "description": "CleanSlate app",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 141,
+      "pushed": "2026-06-15",
+      "ageDays": 11,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": true,
+        "jose": false,
+        "next": true
+      },
+      "flags": [
+        "NO-DEPLOY",
+        "$"
+      ],
+      "url": "https://github.com/Eddiebm/cleanslate"
+    },
+    {
+      "name": "narrator",
+      "description": "Convert PowerPoint slides into AI-narrated voiceover audio",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 202,
+      "pushed": "2026-06-15",
+      "ageDays": 11,
+      "archived": false,
+      "vercel": "narrator",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/narrator"
+    },
+    {
+      "name": "command",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 133,
+      "pushed": "2026-05-25",
+      "ageDays": 32,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/command"
+    },
+    {
+      "name": "tradepal",
+      "description": "learning to trade",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 113,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/tradepal"
+    },
+    {
+      "name": "developer-axis",
+      "description": "Developer Axis (real estate) — split from Eddiebm/bioaxis-claw",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 459,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "developer-axis",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/developer-axis"
+    },
+    {
+      "name": "cbt611h-grant-portal",
+      "description": "cbt611h-grant-portal",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 197,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "grant-portal",
+      "stack": {
+        "supabase": true,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "DRIFT"
+      ],
+      "url": "https://github.com/Eddiebm/cbt611h-grant-portal"
+    },
+    {
+      "name": "furnished-finder-response",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 53,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/furnished-finder-response"
+    },
+    {
+      "name": "FurnishedFinderResponse",
+      "description": "Respond to Furnished Finder",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 34602,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "furnished-finder",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/FurnishedFinderResponse"
+    },
+    {
+      "name": "AmeliasWisdom",
+      "description": "An AI-powered career platform that turns your CV and a job advert into a complete application pack, finds you equivalent roles, tracks your pipeline, and coaches you through the interview — all grounded in your own real evidence.",
+      "lang": "JavaScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 320,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/AmeliasWisdom"
+    },
+    {
+      "name": "captable",
+      "description": "coare captable",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 184,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "captable",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/captable"
+    },
+    {
+      "name": "bioaxis",
+      "description": "BioAxis (R&D) — split from Eddiebm/bioaxis-claw",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 422,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "bioaxis",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/bioaxis"
+    },
+    {
+      "name": "bioaxis-claw",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 699,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "bioaxis",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/bioaxis-claw"
+    },
+    {
+      "name": "basiclaw",
+      "description": "BasicLaw - Law for Ordinary People - Global legal literacy and civic understanding platform",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 1960,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "basiclaw",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": true,
+        "jose": false,
+        "next": true
+      },
+      "flags": [
+        "$"
+      ],
+      "url": "https://github.com/Eddiebm/basiclaw"
+    },
+    {
+      "name": "RealEstateWithoutBullshit",
+      "description": "Real Estate Portal ",
+      "lang": "HTML",
+      "visibility": "PRIVATE",
+      "sizeKB": 86870,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/RealEstateWithoutBullshit"
+    },
+    {
+      "name": "viraldigital",
+      "description": "viral digital store",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 140,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "viraldigital",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": true,
+        "jose": true,
+        "next": true
+      },
+      "flags": [
+        "$"
+      ],
+      "url": "https://github.com/Eddiebm/viraldigital"
+    },
+    {
+      "name": "coare-holdings-",
+      "description": "new wensite",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 34968,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/coare-holdings-"
+    },
+    {
+      "name": "BannermanLeasing",
+      "description": "The app for marketing RentLease App",
+      "lang": "JavaScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 167,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/BannermanLeasing"
+    },
+    {
+      "name": "ghana-rental-listing",
+      "description": "ghana-rental-listing",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 183,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/ghana-rental-listing"
+    },
+    {
+      "name": "landos",
+      "description": "",
+      "lang": "Python",
+      "visibility": "PUBLIC",
+      "sizeKB": 91,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "landos",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/landos"
+    },
+    {
+      "name": "lexos-africa",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 1182,
+      "pushed": "2026-05-23",
+      "ageDays": 34,
+      "archived": false,
+      "vercel": "lexosafrica",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/lexos-africa"
+    },
+    {
+      "name": "audiolens-app",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 333,
+      "pushed": "2026-05-22",
+      "ageDays": 35,
+      "archived": false,
+      "vercel": "audiolens-app",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/audiolens-app"
+    },
+    {
+      "name": "audiolens",
+      "description": "",
+      "lang": "Python",
+      "visibility": "PUBLIC",
+      "sizeKB": 9,
+      "pushed": "2026-05-21",
+      "ageDays": 35,
+      "archived": false,
+      "vercel": "audiolens-app",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/audiolens"
+    },
+    {
+      "name": "msimulizi",
+      "description": "AI narrated video from presentations and audio — msimulizi.com",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 60685,
+      "pushed": "2026-05-20",
+      "ageDays": 37,
+      "archived": false,
+      "vercel": "msimulizi",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/msimulizi"
+    },
+    {
+      "name": "passage",
+      "description": "Passage — digital memorial infrastructure",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 43608,
+      "pushed": "2026-05-17",
+      "ageDays": 39,
+      "archived": false,
+      "vercel": "passage",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/passage"
+    },
+    {
+      "name": "sunrise-baby",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 129,
+      "pushed": "2026-05-15",
+      "ageDays": 42,
+      "archived": false,
+      "vercel": "sunrise-baby",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/sunrise-baby"
+    },
+    {
+      "name": "union",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 904,
+      "pushed": "2026-05-15",
+      "ageDays": 42,
+      "archived": false,
+      "vercel": "union-wedding",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/union"
+    },
+    {
+      "name": "aede-dashboard",
+      "description": "AEDE Multi-Brand Dashboard",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 608,
+      "pushed": "2026-05-12",
+      "ageDays": 44,
+      "archived": false,
+      "vercel": "aede-dashboard",
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": true,
+        "jose": true,
+        "next": false
+      },
+      "flags": [
+        "$"
+      ],
+      "url": "https://github.com/Eddiebm/aede-dashboard"
+    },
+    {
+      "name": "ideabylunch-mcp",
+      "description": "",
+      "lang": "JavaScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 12459,
+      "pushed": "2026-05-10",
+      "ageDays": 47,
+      "archived": false,
+      "vercel": "ideabylunch",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/ideabylunch-mcp"
+    },
+    {
+      "name": "Zelox",
+      "description": "",
+      "lang": "HTML",
+      "visibility": "PUBLIC",
+      "sizeKB": 10,
+      "pushed": "2026-05-08",
+      "ageDays": 49,
+      "archived": false,
+      "vercel": "zelox",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/Zelox"
+    },
+    {
+      "name": "claude-memory-vault",
+      "description": "",
+      "lang": "",
+      "visibility": "PRIVATE",
+      "sizeKB": 7,
+      "pushed": "2026-05-08",
+      "ageDays": 49,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/claude-memory-vault"
+    },
+    {
+      "name": "paylinehq-website",
+      "description": "",
+      "lang": "HTML",
+      "visibility": "PUBLIC",
+      "sizeKB": 198,
+      "pushed": "2026-05-08",
+      "ageDays": 49,
+      "archived": false,
+      "vercel": "paylinehq-website",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/paylinehq-website"
+    },
+    {
+      "name": "ada-markets",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 175,
+      "pushed": "2026-05-07",
+      "ageDays": 49,
+      "archived": false,
+      "vercel": "ada-markets-dashboard",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/ada-markets"
+    },
+    {
+      "name": "appwatch",
+      "description": "app watch",
+      "lang": "HTML",
+      "visibility": "PUBLIC",
+      "sizeKB": 32,
+      "pushed": "2026-05-07",
+      "ageDays": 50,
+      "archived": false,
+      "vercel": "appwatch",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/appwatch"
+    },
+    {
+      "name": "reader",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 110,
+      "pushed": "2026-05-01",
+      "ageDays": 56,
+      "archived": false,
+      "vercel": "reader-app",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/reader"
+    },
+    {
+      "name": "BUSOS",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 8939,
+      "pushed": "2026-04-23",
+      "ageDays": 64,
+      "archived": false,
+      "vercel": "busos-app",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": true,
+        "jose": false,
+        "next": true
+      },
+      "flags": [
+        "$"
+      ],
+      "url": "https://github.com/Eddiebm/BUSOS"
+    },
+    {
+      "name": "age",
+      "description": "Autonomous Growth Engine — event-driven multi-agent growth loop (Next.js, BullMQ, Redis)",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 168,
+      "pushed": "2026-04-20",
+      "ageDays": 67,
+      "archived": false,
+      "vercel": "build-my-first-agent",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": true,
+        "jose": false,
+        "next": true
+      },
+      "flags": [
+        "$"
+      ],
+      "url": "https://github.com/Eddiebm/age"
+    },
+    {
+      "name": "promptguide",
+      "description": "PromptGuide app",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 109,
+      "pushed": "2026-04-18",
+      "ageDays": 69,
+      "archived": false,
+      "vercel": "promptguide",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/promptguide"
+    },
+    {
+      "name": "paylinehq-workers",
+      "description": "",
+      "lang": "JavaScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 60,
+      "pushed": "2026-04-17",
+      "ageDays": 69,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/paylinehq-workers"
+    },
+    {
+      "name": "ablavie-executives",
+      "description": "",
+      "lang": "",
+      "visibility": "PUBLIC",
+      "sizeKB": 8,
+      "pushed": "2026-04-17",
+      "ageDays": 69,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/ablavie-executives"
+    },
+    {
+      "name": "ablavie-dashboard",
+      "description": "",
+      "lang": "HTML",
+      "visibility": "PUBLIC",
+      "sizeKB": 7,
+      "pushed": "2026-04-17",
+      "ageDays": 69,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/ablavie-dashboard"
+    },
+    {
+      "name": "board-dashboard",
+      "description": "",
+      "lang": "HTML",
+      "visibility": "PUBLIC",
+      "sizeKB": 8,
+      "pushed": "2026-04-17",
+      "ageDays": 69,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/board-dashboard"
+    },
+    {
+      "name": "AI_EMPLOYEES",
+      "description": "",
+      "lang": "",
+      "visibility": "PUBLIC",
+      "sizeKB": 8,
+      "pushed": "2026-04-17",
+      "ageDays": 69,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/AI_EMPLOYEES"
+    },
+    {
+      "name": "BUSOS-core",
+      "description": "",
+      "lang": "JavaScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 8251,
+      "pushed": "2026-04-17",
+      "ageDays": 69,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/BUSOS-core"
+    },
+    {
+      "name": "furnished-finder",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 74,
+      "pushed": "2026-04-17",
+      "ageDays": 69,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/furnished-finder"
+    },
+    {
+      "name": "bannerman-group",
+      "description": "",
+      "lang": "HTML",
+      "visibility": "PRIVATE",
+      "sizeKB": 17,
+      "pushed": "2026-04-11",
+      "ageDays": 76,
+      "archived": false,
+      "vercel": "bannermangroup",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/bannerman-group"
+    },
+    {
+      "name": "bannermangroup",
+      "description": "",
+      "lang": "",
+      "visibility": "PUBLIC",
+      "sizeKB": 0,
+      "pushed": "2026-04-07",
+      "ageDays": 80,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/bannermangroup"
+    },
+    {
+      "name": "ai-ceo",
+      "description": "",
+      "lang": "Python",
+      "visibility": "PUBLIC",
+      "sizeKB": 18,
+      "pushed": "2026-04-06",
+      "ageDays": 81,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/ai-ceo"
+    },
+    {
+      "name": "FurnishedFinder",
+      "description": "Response to Furnished Finder",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 74,
+      "pushed": "2026-04-06",
+      "ageDays": 81,
+      "archived": false,
+      "vercel": "furnished-finder",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [],
+      "url": "https://github.com/Eddiebm/FurnishedFinder"
+    },
+    {
+      "name": "frame-app",
+      "description": "",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 68,
+      "pushed": "2026-04-05",
+      "ageDays": 82,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/frame-app"
+    },
+    {
+      "name": "govops",
+      "description": "governance app for coare",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 188,
+      "pushed": "2026-03-31",
+      "ageDays": 86,
+      "archived": false,
+      "vercel": "govops-2pz2",
+      "stack": {
+        "supabase": true,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [
+        "DRIFT"
+      ],
+      "url": "https://github.com/Eddiebm/govops"
+    },
+    {
+      "name": "paylinehq-app",
+      "description": "",
+      "lang": "JavaScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 1655,
+      "pushed": "2026-03-31",
+      "ageDays": 87,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/paylinehq-app"
+    },
+    {
+      "name": "contentmakerdistributor",
+      "description": "make content, repurpose content and distribute it",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 40,
+      "pushed": "2026-03-31",
+      "ageDays": 87,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY"
+      ],
+      "url": "https://github.com/Eddiebm/contentmakerdistributor"
+    },
+    {
+      "name": "CodeMama",
+      "description": "Business Development Engine",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 17693,
+      "pushed": "2026-03-19",
+      "ageDays": 99,
+      "archived": false,
+      "vercel": "code-mama",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/CodeMama"
+    },
+    {
+      "name": "prompt-angel",
+      "description": "A discipline-enforcing system that converts raw ideas into validated, executable build plans. Features Safe Mode for production-ready planning and Impulse Mode as a containment mechanism for exploratory thinking. · Built with Manus",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 400,
+      "pushed": "2026-03-12",
+      "ageDays": 106,
+      "archived": false,
+      "vercel": "mama-prompt-angel",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/prompt-angel"
+    },
+    {
+      "name": "grandangel_cloudflare_pages",
+      "description": "modular grant agent",
+      "lang": "JavaScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 939,
+      "pushed": "2026-03-11",
+      "ageDays": 107,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/grandangel_cloudflare_pages"
+    },
+    {
+      "name": "ameliaswisdomuk",
+      "description": "Get a Job",
+      "lang": "",
+      "visibility": "PRIVATE",
+      "sizeKB": 0,
+      "pushed": "2026-03-10",
+      "ageDays": 108,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/ameliaswisdomuk"
+    },
+    {
+      "name": "ContentCreator",
+      "description": "Create Content On The Fly",
+      "lang": "TypeScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 341,
+      "pushed": "2026-03-04",
+      "ageDays": 114,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": true,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY",
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/ContentCreator"
+    },
+    {
+      "name": "PromptAngel",
+      "description": "Get Your Prompt Before You Vibe Code",
+      "lang": "",
+      "visibility": "PUBLIC",
+      "sizeKB": 0,
+      "pushed": "2026-02-17",
+      "ageDays": 129,
+      "archived": false,
+      "vercel": "mama-prompt-angel",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/PromptAngel"
+    },
+    {
+      "name": "rebwb-site",
+      "description": "",
+      "lang": "HTML",
+      "visibility": "PUBLIC",
+      "sizeKB": 86900,
+      "pushed": "2026-02-09",
+      "ageDays": 137,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY",
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/rebwb-site"
+    },
+    {
+      "name": "GrantFatherSon",
+      "description": "Grant Writing Tool",
+      "lang": "",
+      "visibility": "PRIVATE",
+      "sizeKB": 0,
+      "pushed": "2026-02-01",
+      "ageDays": 145,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/GrantFatherSon"
+    },
+    {
+      "name": "GrantFather",
+      "description": "Real World Tool For Grant Authorship",
+      "lang": "JavaScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 20,
+      "pushed": "2026-01-31",
+      "ageDays": 146,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/GrantFather"
+    },
+    {
+      "name": "kimirepotool",
+      "description": "Intelligence tool for checking small websites",
+      "lang": "",
+      "visibility": "PUBLIC",
+      "sizeKB": 0,
+      "pushed": "2026-01-30",
+      "ageDays": 147,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/kimirepotool"
+    },
+    {
+      "name": "stillhere",
+      "description": "We keep your social media alive while you focus on what matters.",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 2135,
+      "pushed": "2026-01-22",
+      "ageDays": 155,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": true,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "DRIFT",
+        "NO-DEPLOY",
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/stillhere"
+    },
+    {
+      "name": "mfs-project",
+      "description": "REWB Autopilot - AI-powered social media automation",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 21,
+      "pushed": "2026-01-21",
+      "ageDays": 156,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY",
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/mfs-project"
+    },
+    {
+      "name": "MFS-Autopilot",
+      "description": "MFS Autopilot - Marketing Funnel SaaS with AI post generation and Stripe billing",
+      "lang": "TypeScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 196,
+      "pushed": "2026-01-20",
+      "ageDays": 157,
+      "archived": false,
+      "vercel": "mfs-autopilot",
+      "stack": {
+        "supabase": true,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "DRIFT",
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/MFS-Autopilot"
+    },
+    {
+      "name": "Marketing-For-SoloPreneurs",
+      "description": "Solo Marketing Tool",
+      "lang": "",
+      "visibility": "PUBLIC",
+      "sizeKB": 0,
+      "pushed": "2026-01-19",
+      "ageDays": 158,
+      "archived": false,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "NO-DEPLOY",
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/Marketing-For-SoloPreneurs"
+    },
+    {
+      "name": "RoofingCalculator",
+      "description": "",
+      "lang": "JavaScript",
+      "visibility": "PUBLIC",
+      "sizeKB": 5,
+      "pushed": "2025-05-20",
+      "ageDays": 401,
+      "archived": false,
+      "vercel": "roofing-calculator",
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": true
+      },
+      "flags": [
+        "STALE"
+      ],
+      "url": "https://github.com/Eddiebm/RoofingCalculator"
+    },
+    {
+      "name": "roofingcalcpro",
+      "description": "",
+      "lang": "JavaScript",
+      "visibility": "PRIVATE",
+      "sizeKB": 1,
+      "pushed": "2025-05-20",
+      "ageDays": 401,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/roofingcalcpro"
+    },
+    {
+      "name": "Nurses-Rentals-Ruby-",
+      "description": "Nurses Rentals in Ruby",
+      "lang": "",
+      "visibility": "PUBLIC",
+      "sizeKB": 0,
+      "pushed": "2023-02-19",
+      "ageDays": 1222,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/Nurses-Rentals-Ruby-"
+    },
+    {
+      "name": "Nurses-Short-Term-Rental",
+      "description": "This is to develop a website for traveling nurses and healtcare professionals who need to rent a fully furnished place",
+      "lang": "",
+      "visibility": "PUBLIC",
+      "sizeKB": 0,
+      "pushed": "2023-02-19",
+      "ageDays": 1223,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/Nurses-Short-Term-Rental"
+    },
+    {
+      "name": "The-Mob",
+      "description": "Crowdfunding Platform",
+      "lang": "",
+      "visibility": "PUBLIC",
+      "sizeKB": 112,
+      "pushed": "2012-11-30",
+      "ageDays": 4956,
+      "archived": true,
+      "vercel": null,
+      "stack": {
+        "supabase": false,
+        "neon": false,
+        "stripe": false,
+        "jose": false,
+        "next": false
+      },
+      "flags": [
+        "ARCHIVED"
+      ],
+      "url": "https://github.com/Eddiebm/The-Mob"
+    }
+  ]
+}

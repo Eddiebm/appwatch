@@ -1,0 +1,47 @@
+name: Portfolio Scan
+
+# Rebuilds PORTFOLIO.md + portfolio.json from GitHub + Vercel ground truth,
+# so the inventory can never drift from reality. Runs nightly + on demand.
+#
+# Required repo secrets:
+#   PORTFOLIO_GH_TOKEN  - PAT with `repo` scope (to list ALL your repos; the
+#                         default GITHUB_TOKEN can only see this one).
+#   VERCEL_TOKEN        - Vercel token (Account Settings -> Tokens).
+
+on:
+  schedule:
+    - cron: '17 6 * * *'   # 06:17 UTC daily
+  workflow_dispatch:
+
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Vercel CLI
+        run: npm i -g vercel@latest
+
+      - name: Run portfolio scan
+        env:
+          GH_TOKEN: ${{ secrets.PORTFOLIO_GH_TOKEN }}
+          VERCEL_TOKEN: ${{ secrets.VERCEL_TOKEN }}
+        run: node scripts/portfolio-scan.mjs
+
+      - name: Commit regenerated inventory
+        run: |
+          git config user.name "portfolio-bot"
+          git config user.email "bot@appwatch.local"
+          if [ -n "$(git status --porcelain PORTFOLIO.md portfolio.json)" ]; then
+            git add PORTFOLIO.md portfolio.json
+            git commit -m "chore: portfolio scan $(date -u '+%Y-%m-%d')"
+            git push
+          else
+            echo "No inventory changes."
+          fi
